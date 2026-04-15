@@ -1,0 +1,10 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "查一下用户 002 的信息",
+      "additional_kwargs": {},
+      "response_metadata": {}
+    }
+  }
+]

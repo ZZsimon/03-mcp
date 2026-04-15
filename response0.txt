@@ -1,0 +1,10 @@
+[
+  {
+    "name": "query_user",
+    "args": {
+      "userId": "002"
+    },
+    "type": "tool_call",
+    "id": "call_NkiJSYdEJW3JSFXItqvx6YQC"
+  }
+]
